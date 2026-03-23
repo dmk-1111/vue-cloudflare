@@ -6,7 +6,7 @@ const name = ref('');
 onMounted( async () => {
   // const response = await fetch("http://127.0.0.1:8787")
   // name.value = await response.text()
-  fetch('https://worker-api.motedee02.workers.dev/show-employees')
+  fetch('api/show-employees')
   .then(res => res.json())
   .then(data => {
     data.forEach(d => {
